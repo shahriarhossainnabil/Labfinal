@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browse Jobs</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Available Jobs</h1>
+    <a href="index.html" class="btn">Home</a>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h2>Explore Open Positions</h2>
+      <div id="publicJobs">Loading jobs...</div>
+    </section>
+  </main>
+
+  <script src="js/jobs.js"></script>
+</body>
+</html>
